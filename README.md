@@ -1,4 +1,4 @@
-# Unreliable Mechanic: False North
+# Unreliable Mechanic
 
 A small browser maze game about trusting your instruments a little too much.
 
