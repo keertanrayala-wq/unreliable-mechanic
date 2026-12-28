@@ -6,7 +6,7 @@ Recover three relay shards, then find the uplink before the timer runs out. The 
 
 ## Play
 
-[Play Unreliable Mechanic online](https://keertanrayala-wq.github.io/unreliable-mechanic/).
+[Play Unreliable Mechanic online](https://keertanrayala-wq.github.io/unreliable-mechanic/?v=a4b8fef-live).
 
 To run it locally, open `index.html` in any modern browser. No install or build step is required.
 
